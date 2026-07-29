@@ -1,90 +1,119 @@
-# 🚖 Uber Ride Analytics Dashboard | Power BI
+# 🚖 Uber Ride Booking Analytics Dashboard
 
-<p align="center">
-
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![DAX](https://img.shields.io/badge/DAX-0176D3?style=for-the-badge)
-![Power Query](https://img.shields.io/badge/Power%20Query-217346?style=for-the-badge)
-![Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
-
-</p>
+> An interactive Business Intelligence solution built in **Microsoft Power BI** to monitor booking performance, revenue trends, ride cancellations, customer experience, and operational efficiency through data-driven dashboards.
 
 ---
 
-## 📌 Project Overview
+## Business Problem
 
-This project presents an **end-to-end Business Intelligence solution** developed using **Power BI** to analyze Uber ride booking data. The dashboard transforms raw booking records into actionable business insights using **Power Query, DAX, Data Modeling, and Interactive Visualizations**.
+Ride-booking platforms generate thousands of booking records every day, but raw transactional data alone provides little business value. Decision-makers need a consolidated view of operational performance to understand demand patterns, monitor revenue, investigate ride cancellations, and improve customer satisfaction.
 
-The report helps stakeholders monitor key business metrics, identify operational bottlenecks, analyze customer behavior, evaluate revenue performance, and make data-driven decisions.
-
----
-
-# 🎯 Business Problem
-
-Ride-booking companies generate millions of booking records every day. Without proper analysis, it is difficult to identify revenue trends, cancellation patterns, peak demand periods, customer satisfaction levels, and operational inefficiencies.
-
-This dashboard helps answer questions such as:
-
-- Which vehicle generates the highest revenue?
-- Why are rides getting cancelled?
-- Which time slots experience peak demand?
-- Which payment methods are preferred?
-- How satisfied are customers?
-- Which locations generate the highest number of bookings?
+This project converts raw ride booking data into an interactive analytics solution that enables stakeholders to identify trends, monitor KPIs, and support operational decision-making.
 
 ---
 
-# 🛠 Tools & Technologies
+## Solution Overview
 
-- Microsoft Power BI
-- Power Query
-- DAX (Data Analysis Expressions)
-- Microsoft Excel
-- Data Modeling (Star Schema)
+The solution follows a complete Business Intelligence workflow:
 
----
+- Cleaned and transformed raw Excel data using **Power Query**
+- Built a dimensional data model using a **Star Schema**
+- Created business KPIs with **DAX**
+- Designed interactive dashboards for executive reporting
+- Enabled dynamic filtering through slicers and cross-highlighting
 
-# 📊 Dashboard Pages
-
-## 🏠 Home
-
-Navigation page providing quick access to all dashboards.
+The dashboards are intended for operational managers and business stakeholders who require quick access to booking performance and service metrics.
 
 ---
 
-## 📈 Executive Dashboard
+## Technology Stack
+
+| Category | Technology |
+|-----------|------------|
+| Business Intelligence | Microsoft Power BI Desktop |
+| Data Preparation | Power Query |
+| Analytics | DAX |
+| Data Source | Microsoft Excel |
+| Data Modeling | Star Schema |
+
+---
+
+## Project Architecture
+
+```text
+Uber Dataset
+      │
+      ▼
+Power Query
+(Data Cleaning & Transformation)
+      │
+      ▼
+Star Schema Data Model
+(Calendar + Uber_Rides)
+      │
+      ▼
+DAX Measures
+(KPIs & Business Metrics)
+      │
+      ▼
+Interactive Power BI Dashboards
+      │
+      ▼
+Business Insights
+```
+
+---
+
+## Dashboard Overview
+
+### 📊 Executive Dashboard
+
+Provides a high-level overview of business performance through key operational KPIs.
+
+**Highlights**
 
 - Total Bookings
 - Total Revenue
 - Completion Rate
 - Cancellation Rate
-- Monthly Revenue Trend
+- Monthly Booking Trend
 - Booking Status Distribution
 
 ---
 
-## 💰 Revenue Analysis
+### 💰 Revenue Analysis
+
+Focuses on financial performance across different ride categories.
+
+**Highlights**
 
 - Revenue by Vehicle Type
 - Revenue by Payment Method
+- Monthly Revenue Trend
 - Average Booking Value
 - Average Ride Distance
-- Monthly Revenue Trend
 
 ---
 
-## ❌ Cancellation Analysis
+### ❌ Cancellation Analysis
+
+Analyses failed bookings to identify operational bottlenecks.
+
+**Highlights**
 
 - Customer Cancellation Reasons
 - Driver Cancellation Reasons
 - Ride Outcome Distribution
 - Cancellation by Vehicle Type
-- No Driver Found Analysis
+- Booking Status Analysis
 
 ---
 
-## ⭐ Customer Experience
+### ⭐ Customer Experience
+
+Measures service quality using customer and driver feedback.
+
+**Highlights**
 
 - Customer Ratings
 - Driver Ratings
@@ -94,84 +123,65 @@ Navigation page providing quick access to all dashboards.
 
 ---
 
-## 📍 Time & Location Analysis
+### 📍 Time & Location Analysis
 
+Explores booking demand across different time periods and locations.
+
+**Highlights**
+
+- Booking Trends
 - Peak Booking Hours
-- Monthly Booking Trend
-- Top Pickup Locations
-- Top Drop Locations
+- Pickup Locations
+- Drop Locations
 - Revenue by Route
 
 ---
 
-# 📸 Dashboard Preview
+## Key Features
 
-## 🏠 Home Page
-
-![Home](Screenshots/Home_Page.png)
-
----
-
-## 📈 Executive Dashboard
-
-![Executive Dashboard](Screenshots/Executive_Dashboard.png)
+- End-to-end data transformation using Power Query
+- Star Schema data model for efficient reporting
+- Calendar dimension for time-based analysis
+- DAX measures for KPI calculation
+- Interactive slicers and cross-filtering
+- Multi-page dashboard navigation
+- Business-focused visualizations for operational analysis
 
 ---
 
-## 💰 Revenue Analysis
+## Key Business Insights
 
-![Revenue Analysis](Screenshots/Revenue_Analysis.png)
+The dashboard enables stakeholders to:
 
----
-
-## ❌ Cancellation Analysis
-
-![Cancellation Analysis](Screenshots/Cancellation_Analysis.png)
-
----
-
-## ⭐ Customer Experience
-
-![Customer Experience](Screenshots/Customer_Experience.png)
+- Monitor booking volume and operational performance
+- Compare revenue across vehicle categories
+- Evaluate ride completion and cancellation rates
+- Identify major cancellation reasons
+- Analyse customer and driver ratings
+- Track booking demand by time and location
+- Understand payment method preferences
 
 ---
 
-## 📍 Time & Location Analysis
+## Repository Structure
 
-![Time & Location](Screenshots/Time_Location_Analysis.png)
-
----
-
-# 📈 Key Business Insights
-
-- 🚗 SUVs generated the highest overall revenue.
-- 🌆 Evening hours recorded the highest ride demand.
-- ❌ Customer cancellations were primarily caused by longer waiting times.
-- 💳 UPI emerged as the most preferred payment method.
-- ⭐ Premium vehicle categories achieved higher customer ratings.
-- 📍 A small number of pickup locations contributed to a significant portion of total bookings.
-
----
-
-# 📂 Project Structure
-
-```
-Uber-Ride-Analytics-PowerBI
+```text
+Uber-Ride-Analytics-PowerBI/
 │
-├── Dashboard
-│   └── Uber_Ride_Analytics.pbix
+├── reports/
+│   └── uber_rides.pbix
 │
-├── Dataset
-│   └── Uber_Rides.xlsx
+├── data/
+│   └── uber.xlsx
 │
-├── Screenshots
-│   ├── Home_Page.png
-│   ├── Executive_Dashboard.png
-│   ├── Revenue_Analysis.png
-│   ├── Cancellation_Analysis.png
-│   ├── Customer_Experience.png
-│   └── Time_Location_Analysis.png
-│
+├── screenshots/
+│   └── cancellation_analysis.png
+│   └── customer & driver experience.png
+│   └── executive_overview.png
+│   └── home_page.png
+│   └── revenue_analysis.png
+│   └── time and location analysis.png
+│    
 ├── README.md
 │
 └── LICENSE
@@ -179,70 +189,37 @@ Uber-Ride-Analytics-PowerBI
 
 ---
 
-# 📊 Data Model
+## How to Open the Project
 
-This project follows a **Star Schema** data model.
-
-### Fact Table
-
-- Uber_Rides
-
-### Dimension Tables
-
-- Calendar
-
-The model enables efficient filtering, time intelligence, and optimized report performance.
+1. Clone or download this repository.
+2. Open `reports/uber_rides.pbix` using **Microsoft Power BI Desktop**.
+3. If prompted, reconnect the Excel dataset from the `Dataset` folder.
+4. Refresh the data model to load the latest data.
 
 ---
 
-# 📌 DAX Measures
+## Dataset Information
 
-Some of the key DAX measures created include:
+The dataset contains ride-level booking information, including:
 
-- Total Bookings
-- Completed Bookings
-- Cancelled Bookings
-- Total Revenue
-- Completion Rate
-- Cancellation Rate
-- Average Booking Value
-- Average Ride Distance
-- Average Customer Rating
-- Average Driver Rating
+- Booking Status
+- Booking Date
+- Vehicle Type
+- Pickup Location
+- Drop Location
+- Ride Distance
+- Booking Value
+- Payment Method
+- Customer Rating
+- Driver Rating
+- Cancellation Reasons
 
----
-
-# 📚 Skills Demonstrated
-
-- Data Cleaning
-- Data Transformation
-- Power Query
-- Data Modeling
-- DAX
-- KPI Design
-- Interactive Dashboards
-- Business Intelligence
-- Data Visualization
-- Data Storytelling
+Missing values were analysed during data preparation and retained where they represented valid business scenarios, such as cancelled rides without payment details.
 
 ---
 
-# 🚀 Future Improvements
-
-- Power BI Service Deployment
-- Row-Level Security (RLS)
-- Dynamic Tooltips
-- Drill-through Pages
-- Mobile Layout Optimization
-- Forecasting
-- Real-time Dashboard Integration
-
----
-
-# 👨‍💻 Author
+## Author
 
 **Roshan Jadhao**
 
-If you found this project helpful, feel free to ⭐ the repository.
-
----
+If you found this project useful, consider giving the repository a ⭐.
